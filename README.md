@@ -10,6 +10,8 @@
   <img src="https://img.shields.io/badge/Dependencies-Zero-10b981?style=for-the-badge" alt="Zero Dependencies" />
 </p>
 
+> **This version is retired.** The current portfolio is at **https://alimul-avro.github.io/** ([source](https://github.com/alimul-avro/alimul-avro.github.io)). The `_redirects` file sends visitors of the old address there.
+
 ---
 
 ## Quick Start
