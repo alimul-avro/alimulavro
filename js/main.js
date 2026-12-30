@@ -310,12 +310,11 @@ document.addEventListener('DOMContentLoaded', function() {
             const email = document.getElementById('email').value;
             const message = document.getElementById('message').value;
             
-            // Here you would typically send the form data to a server
-            // For demo purposes, we'll just log it and show an alert
-            console.log({ name, email, message });
-            
-            alert('Thank you for your message! I will get back to you soon.');
-            contactForm.reset();
+            // The site has no server, so open the visitor's email app with the
+            // message filled in. They press Send there.
+            const subject = encodeURIComponent(`Portfolio message from ${name}`);
+            const body = encodeURIComponent(`${message}\n\nFrom: ${name} <${email}>`);
+            window.location.href = `mailto:avroalimul@gmail.com?subject=${subject}&body=${body}`;
             
             // Reset floating labels
             document.querySelectorAll('.form-group label').forEach(label => {
